@@ -1,0 +1,41 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# Rust/Tauri
+target/
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Media / Large files
+*.iso
+*.mp4
+*.mkv
+*.zip
+*.rar
+*.tar.gz
+
+# Temp files and backups in root
+
+*.bak
+*.orig
+*.swp
+*~
+backup_*.rs
+current_code.rs
+fix*.js
+make_changes*.js
+rewrite_algorithm.js
+setup.js
+string_replacer.js
+test_script.js
+.ruff_cache/
+.playwright-cli/
