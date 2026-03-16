@@ -1,6 +1,5 @@
 <h1 align="center">
-  <img src="./ligeirinho_app/public/icon.png" width="128" alt="Ligeirinho Logo">
-  <br>
+  
   ⚡ Ligeirinho
 </h1>
 
